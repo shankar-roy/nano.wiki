@@ -1,8 +1,9 @@
 
 
 
-[Setting up Jetson Nano: The Basics](https://jkjung-avt.github.io/setting-up-nano/)
-[Installing OpenCV 3.4.6 on Jetson Nano](https://jkjung-avt.github.io/opencv-on-nano/)
+* [Setting up Jetson Nano: The Basics](https://jkjung-avt.github.io/setting-up-nano/)
+* [Installing OpenCV 3.4.6 on Jetson Nano](https://jkjung-avt.github.io/opencv-on-nano/)
+* [Script to intsall Open CV 4.1.1 on Jetson nano](https://github.com/AastaNV/JEP/blob/master/script/install_opencv4.1.1_Jetson.sh)
 
 ***
 
