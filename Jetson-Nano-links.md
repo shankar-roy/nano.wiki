@@ -2,6 +2,7 @@
 
 
 [Setting up Jetson Nano: The Basics](https://jkjung-avt.github.io/setting-up-nano/)
+[Installing OpenCV 3.4.6 on Jetson Nano](https://jkjung-avt.github.io/opencv-on-nano/)
 
 ***
 
